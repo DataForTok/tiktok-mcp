@@ -1,0 +1,44 @@
+{
+  "name": "@datafortok/mcp",
+  "version": "1.0.0",
+  "description": "Stdio bridge to the DataForTok remote MCP server: public TikTok profiles and videos as JSON for AI agents.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tiktok",
+    "tiktok-api",
+    "datafortok"
+  ],
+  "homepage": "https://datafortok.com/docs/mcp-server",
+  "bugs": {
+    "url": "https://github.com/DataForTok/tiktok-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DataForTok/tiktok-mcp.git"
+  },
+  "license": "MIT",
+  "author": "BSI OÜ <info@datafortok.com>",
+  "type": "module",
+  "bin": {
+    "datafortok-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.0"
+  }
+}
