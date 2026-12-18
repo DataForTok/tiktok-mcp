@@ -1,15 +1,22 @@
 {
   "name": "@datafortok/mcp",
   "version": "1.0.0",
-  "description": "Stdio bridge to the DataForTok remote MCP server: public TikTok profiles and videos as JSON for AI agents.",
+  "description": "TikTok MCP server bridge: let Claude, Cursor and other AI agents read public TikTok profiles and videos as JSON from the DataForTok remote MCP server. Free test keys at datafortok.com.",
   "keywords": [
     "mcp",
+    "mcp-server",
     "model-context-protocol",
     "tiktok",
     "tiktok-api",
+    "tiktok-data",
+    "tiktok-scraper",
+    "ai-agents",
+    "social-media",
+    "api",
+    "claude",
     "datafortok"
   ],
-  "homepage": "https://datafortok.com/docs/mcp-server",
+  "homepage": "https://datafortok.com",
   "bugs": {
     "url": "https://github.com/DataForTok/tiktok-mcp/issues"
   },
