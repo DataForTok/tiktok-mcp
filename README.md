@@ -1,6 +1,6 @@
 # DataForTok TikTok MCP server
 
-<!-- Glama badge goes here once the listing exists: [![DataForTok MCP server](https://glama.ai/mcp/servers/<id>/badge)](https://glama.ai/mcp/servers/<id>) -->
+[![DataForTok/tiktok-mcp MCP server](https://glama.ai/mcp/servers/DataForTok/tiktok-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DataForTok/tiktok-mcp)
 
 [DataForTok](https://datafortok.com) is a TikTok data API with a remote [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI agents public TikTok profiles and videos as JSON, with no TikTok login. This repository is `@datafortok/mcp`, a small stdio bridge to that remote server for MCP clients that can only start local servers.
 
@@ -161,12 +161,17 @@ A scraper tool waits up to 50 seconds for its job. If the job is still running, 
 
 4 credits per result, charged only when a job succeeds; 400 free credits (100 results) once you confirm your email, no card needed. Credit packs: https://datafortok.com/pricing.
 
+## Glama
+
+This server is listed on Glama: https://glama.ai/mcp/servers/DataForTok/tiktok-mcp. There you can browse its tools, check its quality score and try it in the browser with Glama's [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
+
 ## Links
 
 - MCP server docs: https://datafortok.com/docs/mcp-server
 - Connect with OAuth (Claude, ChatGPT): https://datafortok.com/docs/connect-claude-chatgpt
 - Sign up: https://datafortok.com/signup
 - Contact: info@datafortok.com
+- Setup guide for AI agents (Cline and others): [llms-install.md](llms-install.md)
 
 ## Build from source
 
