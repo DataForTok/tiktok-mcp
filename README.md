@@ -2,7 +2,7 @@
 
 [![DataForTok/tiktok-mcp MCP server](https://glama.ai/mcp/servers/DataForTok/tiktok-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DataForTok/tiktok-mcp)
 
-[DataForTok](https://datafortok.com): public TikTok data for AI agents, with a spending cap on every key and a reason for every empty result. Its remote [Model Context Protocol](https://modelcontextprotocol.io) server gives AI agents public TikTok profiles and videos as JSON, with no TikTok login. This repository is `@datafortok/mcp`, a small stdio bridge to that remote server for MCP clients that can only start local servers.
+[DataForTok](https://datafortok.com): public TikTok data for AI agents, with a spending cap you can set on every key and a reason for every empty result. Its remote [Model Context Protocol](https://modelcontextprotocol.io) server gives AI agents public TikTok profiles, profile videos and videos as JSON, with no TikTok login. This repository is `@datafortok/mcp`, a small stdio bridge to that remote server for MCP clients that can only start local servers.
 
 ## Remote server (preferred)
 
@@ -137,29 +137,29 @@ Stdio bridge:
 
 ## Tools
 
-Live with real data:
+With a live key (or a live OAuth connection) the server lists only the tools that key can use, all live with real data and annotated read-only:
 
 | Tool | What it does |
 |---|---|
 | `tiktok_profile` | Public profile of a TikTok user by username or profile URL: name, bio, avatar, follower, following, like and video counts. |
+| `tiktok_profile_videos` | A user's public videos, newest first, each with the same fields as a video; pinned videos are marked `pinned: true` where their date puts them. `limit` 1–100 (default 20); `nextCursor` pages back through the whole profile. |
 | `tiktok_video` | One public video or photo post by URL, short link or id: caption, author, play, like, comment, share and save counts, sound, hashtags, media URLs. |
 | `get_job` | A job's status and results; finishes a job a scraper tool left running, and pages through long results with `offset`. Free. |
 | `list_jobs` | Your jobs, newest first, filtered by status or endpoint. Free. |
 | `get_account` | Credit balance, credits held by running jobs, rate limit and the key's monthly cap. Free. |
 
-Listed by the server but **not enabled for live keys**. A live key's call is refused with `403 endpoint_not_enabled`, at no charge; a `sk_test_` key returns sample data only:
+Coming soon. A `sk_test_` key lists these two as well (8 tools in all) and they return sample data only; with live access they are not listed yet:
 
 | Tool | What it does |
 |---|---|
 | `tiktok_comments` | Top-level comments on a public video. |
 | `tiktok_search` | Public videos matching a keyword. |
-| `tiktok_profile_videos` | A user's most recent public videos. |
 
 A scraper tool waits up to 50 seconds for its job. If the job is still running, the answer carries its id, and the agent calls `get_job` with it instead of running the scraper again.
 
 ## Pricing
 
-4 credits per profile or video, charged only when a job succeeds; the list tools (comments, search, a profile's videos) cost 1 credit per item once they are enabled. 400 free credits (100 free lookups) once you confirm your email, no card needed; credits never expire. Credit packs: https://datafortok.com/pricing.
+2 credits per profile or video and 1 credit per video of a profile's video list, charged only when a job succeeds; a `not_found` or `private` answer and a failed job are free. 200 free credits (100 free lookups) once you confirm your email, no card needed; credits never expire. Credit packs: https://datafortok.com/pricing.
 
 ## Glama
 

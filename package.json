@@ -1,7 +1,7 @@
 {
   "name": "@datafortok/mcp",
   "version": "1.0.0",
-  "description": "TikTok MCP server bridge: let Claude, Cursor and other AI agents read public TikTok profiles and videos as JSON from the DataForTok remote MCP server. Free test keys at datafortok.com.",
+  "description": "TikTok profiles, profile videos and videos for AI agents, with a spending cap you can set per key. Stdio bridge to the DataForTok remote MCP server; free test keys at datafortok.com.",
   "keywords": [
     "mcp",
     "mcp-server",
