@@ -2,7 +2,7 @@
 
 [![DataForTok/tiktok-mcp MCP server](https://glama.ai/mcp/servers/DataForTok/tiktok-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DataForTok/tiktok-mcp)
 
-[DataForTok](https://datafortok.com) is a TikTok data API with a remote [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI agents public TikTok profiles and videos as JSON, with no TikTok login. This repository is `@datafortok/mcp`, a small stdio bridge to that remote server for MCP clients that can only start local servers.
+[DataForTok](https://datafortok.com): public TikTok data for AI agents, with a spending cap on every key and a reason for every empty result. Its remote [Model Context Protocol](https://modelcontextprotocol.io) server gives AI agents public TikTok profiles and videos as JSON, with no TikTok login. This repository is `@datafortok/mcp`, a small stdio bridge to that remote server for MCP clients that can only start local servers.
 
 ## Remote server (preferred)
 
