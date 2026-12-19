@@ -159,7 +159,7 @@ A scraper tool waits up to 50 seconds for its job. If the job is still running, 
 
 ## Pricing
 
-4 credits per result, charged only when a job succeeds; 400 free credits (100 results) once you confirm your email, no card needed. Credit packs: https://datafortok.com/pricing.
+4 credits per profile or video, charged only when a job succeeds; the list tools (comments, search, a profile's videos) cost 1 credit per item once they are enabled. 400 free credits (100 free lookups) once you confirm your email, no card needed; credits never expire. Credit packs: https://datafortok.com/pricing.
 
 ## Glama
 

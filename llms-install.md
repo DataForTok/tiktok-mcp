@@ -7,7 +7,7 @@ You are setting up DataForTok, a remote MCP server that returns public TikTok pr
 Ask the user for their DataForTok API key. Do not invent one and do not continue without it.
 
 - If they have none: they sign up at https://datafortok.com/signup (400 free credits = 100 results once the email is confirmed, no card) and create a key at https://datafortok.com/dashboard/keys.
-- `sk_live_...` keys return real data and spend credits (4 credits per result, only when a job succeeds). `sk_test_...` keys are free and return sample data.
+- `sk_live_...` keys return real data and spend credits (4 credits per profile or video, 1 credit per item of a list, only when a job succeeds). `sk_test_...` keys are free and return sample data.
 - Never print the key back in chat, write it to a file inside the user's project, or commit it.
 
 ## 2. Add the server
