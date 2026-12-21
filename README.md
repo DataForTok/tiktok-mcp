@@ -1,5 +1,7 @@
 # DataForTok TikTok MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-datafortok-tiktok-mcp-c8ecc2a7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-datafortok-tiktok-mcp-c8ecc2a7)
+
 [![DataForTok/tiktok-mcp MCP server](https://glama.ai/mcp/servers/DataForTok/tiktok-mcp/badges/score.svg)](https://glama.ai/mcp/servers/DataForTok/tiktok-mcp)
 
 [DataForTok](https://datafortok.com): public TikTok data for AI agents, with a spending cap you can set on every key and a reason for every empty result. Its remote [Model Context Protocol](https://modelcontextprotocol.io) server gives AI agents public TikTok profiles, profile videos and videos as JSON, with no TikTok login. This repository is `@datafortok/mcp`, a small stdio bridge to that remote server for MCP clients that can only start local servers.
