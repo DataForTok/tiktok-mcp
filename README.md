@@ -50,6 +50,15 @@ Stdio bridge, in `claude_desktop_config.json`:
 }
 ```
 
+### Claude.ai and ChatGPT
+
+Both connect to the remote server with OAuth; there is no API key to paste.
+
+- **Claude.ai**: add a custom connector with the URL `https://api.datafortok.com/mcp`, leave the client ID and secret empty, and sign in.
+- **ChatGPT**: in developer mode, create a connector (an app) with the URL `https://api.datafortok.com/mcp` and OAuth authentication, and sign in.
+
+On the consent page at datafortok.com you choose live data with a monthly credit cap, or free test data. Step by step: https://datafortok.com/docs/connect-claude-chatgpt
+
 ### Claude Code
 
 Remote with an API key:
