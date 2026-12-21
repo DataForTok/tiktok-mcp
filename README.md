@@ -181,6 +181,7 @@ This server is listed on Glama: https://glama.ai/mcp/servers/DataForTok/tiktok-m
 - Sign up: https://datafortok.com/signup
 - Contact: info@datafortok.com
 - Setup guide for AI agents (Cline and others): [llms-install.md](llms-install.md)
+- Contributing: [CONTRIBUTING.md](CONTRIBUTING.md); reporting a security problem: [SECURITY.md](SECURITY.md)
 
 ## Build from source
 

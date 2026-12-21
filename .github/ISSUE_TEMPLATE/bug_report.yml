@@ -1,0 +1,45 @@
+name: Bug report
+description: The stdio bridge (@datafortok/mcp) or the setup instructions in this repository do not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository holds the stdio bridge and the setup instructions for the [DataForTok](https://datafortok.com) MCP server.
+        Never paste an API key (`sk_live_...` or `sk_test_...`) into an issue: issues are public.
+        For questions about your account, credits or the data a tool returned, write to info@datafortok.com instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got. Include the error text, with any key removed.
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How you connect
+      options:
+        - Stdio bridge (npx @datafortok/mcp)
+        - Remote server with an API key
+        - Remote server with OAuth
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: MCP client and version
+      placeholder: Claude Desktop 1.2, Cursor 2.0, VS Code 1.105
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Bridge and Node.js versions
+      description: Only for the stdio bridge. `npm view @datafortok/mcp version` and `node --version`.
+      placeholder: "@datafortok/mcp 1.0.0, Node.js 22.11"
+  - type: input
+    id: job
+    attributes:
+      label: Job id
+      description: If a tool call answered with a job id, add it.

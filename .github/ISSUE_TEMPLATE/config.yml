@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: MCP server documentation
+    url: https://datafortok.com/docs/mcp-server
+    about: Tools, authentication, costs and limits of the DataForTok MCP server.
+  - name: Troubleshooting
+    url: https://datafortok.com/docs/troubleshooting
+    about: Common errors and how to fix them.
